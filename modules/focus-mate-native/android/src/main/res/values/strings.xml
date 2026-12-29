@@ -1,0 +1,4 @@
+<resources>
+  <string name="focusmate_accessibility_label">FocusMate App Limit Enforcer</string>
+  <string name="focusmate_accessibility_description">FocusMate uses this permission solely to detect which app you open so it can show a reminder screen when your configured daily limit for that app is reached. FocusMate does NOT read screen text, messages, passwords, or keystrokes, and never leaves your device.</string>
+</resources>

@@ -1,0 +1,7 @@
+{
+  "name": "focus-mate-native",
+  "version": "1.0.0",
+  "description": "Local Expo native Android module for FocusMate digital wellbeing monitoring, app limits, and battery alerts.",
+  "main": "src/index.ts",
+  "types": "src/index.ts"
+}
